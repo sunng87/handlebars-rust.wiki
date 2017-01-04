@@ -6,3 +6,6 @@
 * [Pencil](https://github.com/fengsp/pencil) web framework
 * [rust-kr](https://rust-kr.org/) Korean Rust community
 * [Rink](https://github.com/tiffany352/rink-rs) Unit conversion tool
+* [untitaker/mysteryshack](https://github.com/untitaker/mysteryshack) Remote storage server
+* [Rocket](https://rocket.rs/) Rocket web framework
+
