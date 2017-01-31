@@ -10,3 +10,4 @@
 * [untitaker/mysteryshack](https://github.com/untitaker/mysteryshack) Remote storage server
 * [Rocket](https://rocket.rs/) Rocket web framework
 * [DTMF.io](https://dtmf.io/) Phone number rental service
+* [rust-lang/thanks](https://thanks.rust-lang.org/) A web app for contributors to rust 
