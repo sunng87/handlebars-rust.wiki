@@ -11,3 +11,4 @@
 * [Rocket](https://rocket.rs/) Rocket web framework
 * [DTMF.io](https://dtmf.io/) Phone number rental service
 * [rust-lang/thanks](https://thanks.rust-lang.org/) A web app for contributors to rust 
+* [cargo](http://doc.crates.io/guide.html#templates) The default Rust build tool is using handlebars-rust for project template.
