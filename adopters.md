@@ -11,5 +11,6 @@
 * [Rocket](https://rocket.rs/) Rocket web framework
 * [DTMF.io](https://dtmf.io/) Phone number rental service
 * [rust-lang/thanks](https://thanks.rust-lang.org/) A web app for contributors to rust 
-* [cargo](http://doc.crates.io/guide.html#templates) The default Rust build tool is using handlebars-rust for project template.
+* ~~[cargo](http://doc.crates.io/guide.html#templates) The default Rust build tool is using handlebars-rust for project template.~~ (feature removed)
 * [rust-lang-cn](https://github.com/rust-cn/rust_lang_cn) A Chinese rust community site built with iron and handlebars.
+* [cargo-web](https://github.com/koute/cargo-web) a cargo subcommand for web development
