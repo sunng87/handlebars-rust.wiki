@@ -1,5 +1,6 @@
 # handlebars-rust users
 
+* [rust-lang.org](http://www.rust-lang.org) the official website of rust programming language
 * [docs.rs](http://docs.rs) rust community crates documentation
 * [habitat](https://www.habitat.sh/) automation framework from Chef
 * [mdbook](https://github.com/azerupi/mdBook) gitbook-like site generator
