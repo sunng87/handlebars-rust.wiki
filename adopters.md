@@ -5,6 +5,7 @@
 * [habitat](https://www.habitat.sh/) automation framework from Chef
 * [mdbook](https://github.com/azerupi/mdBook) gitbook-like site generator
 * [Pencil](https://github.com/fengsp/pencil) web framework
+* [ffizer](https://github.com/ffizer/ffizer/) a files and folders initializer / generator. Create any kind (or part) of project from template.
 * [porteurbars](https://github.com/softprops/porteurbars) project templating tool
 * [rust-kr](https://rust-kr.org/) Korean Rust community
 * [Rink](https://github.com/tiffany352/rink-rs) Unit conversion tool
