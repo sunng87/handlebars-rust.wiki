@@ -18,3 +18,4 @@
 * [cargo-web](https://github.com/koute/cargo-web) a cargo subcommand for web development
 * [criterion](https://github.com/japaric/criterion.rs) benchmark tool 
 * [gluon](https://github.com/gluon-lang/gluon) A programming language on top of rust, using handlebars to generate its documentation
+* [Hagrid](https://gitlab.com/hagrid-keyserver/hagrid) ..as in, keeper of keys. OpenPGP keyserver running [keys.openpgp.org](https://keys.openpgp.org)
