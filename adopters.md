@@ -19,3 +19,4 @@
 * ~~[criterion](https://github.com/japaric/criterion.rs) benchmark tool~~ (ported to their home-made template engine)
 * [gluon](https://github.com/gluon-lang/gluon) A programming language on top of rust, using handlebars to generate its documentation
 * [Hagrid](https://gitlab.com/hagrid-keyserver/hagrid) ..as in, keeper of keys. OpenPGP keyserver running [keys.openpgp.org](https://keys.openpgp.org)
+* [hagen](https://github.com/ctron/hagen) a static website generator
